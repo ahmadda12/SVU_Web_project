@@ -1,0 +1,111 @@
+/* Import Cairo font for better Arabic readability */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+
+
+/* Base styles and background */
+body {
+font-family: 'Cairo', sans-serif;
+background: #ddd9d9;
+}
+
+.hero {
+background: #787e86;
+padding: 80px 0;
+}
+
+.slider-img {
+height: 400px;
+object-fit: cover;
+}
+
+#topBtn {
+position: fixed;
+bottom: 20px;
+left: 20px;
+display: none;
+}
+/* Dark Mode styles applied via JavaScript */
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.navbar{
+    background-color:#1e3a8a !important;
+      position: sticky;
+    top: 0;
+    z-index: 10000;
+}
+.nav-link:hover{
+    color:#1e3a8a !important;
+    background-color: aliceblue;
+}
+.navbar-brand img{
+    width: 70px;
+    height:70px;
+}
+.hero .container a:hover{
+    box-shadow: 0 0 6px aliceblue;
+
+}
+.carousel-inner h3{
+    color: aliceblue ;
+    text-shadow:0 0 10px #1e3a8a  ;
+    font-weight: 800;
+    font-size:30px;
+}
+
+.container .text-center span:hover{
+    box-shadow:  0 0px 4px black;
+    scale: 1.1;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+/* Enhance cards with shadows and rounded corners */
+.card{
+    border:none;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    transition:.3s;
+
+}
+
+.btn-primary{
+    background-color:#2563eb;
+    border-color:#2563eb;
+}
+.btn-primary:hover{
+    scale: 1.1;
+    transition: 0.5s;
+    background-color: #3773f3;
+    color: white;
+}
+.btn-success{
+    background-color:#16a34a;
+    border-color:#16a34a;
+}
+
+h1,h2,h3,h4{
+    color:#1e3a8a;
+}
+.btn-warning{
+    background-color: #1e3a8a !important;
+    border-color: #0915bd;
+    color: white;
+    border-radius: 30px;
+}
+
+.btn-warning:hover{
+    background-color: #10056e;
+    border-color: #a79fa2;
+}
+.map img{
+    width:800px;
+    height:20px;
+}
